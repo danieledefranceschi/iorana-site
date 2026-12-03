@@ -7,9 +7,7 @@
     anomia/copertina.jpg  (la copertina, nella stessa cartella)
 
   COSA CAMBIARE, e dove:
-    - il link ad Amazon, dal 3 dicembre:  cerca  AMAZON
-      (sostituisci l'intero <p class="uscita"> con il pulsante
-       che trovi subito sotto, tra i commenti)
+    - il link ad Amazon:  cerca  AMAZON  (e la riga "Acquista" nella scheda)
     - la sinossi      cerca   <section class="storia">
     - la biografia    cerca   <section class="autore">
     - il book trailer cerca   <section class="booktrailer">
@@ -20,10 +18,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ANOMIA · Daniele Defranceschi</title>
-<meta name="description" content="ANOMIA, romanzo di Daniele Defranceschi. IORANA Edizioni. Dal 3 dicembre 2026 su Amazon.">
+<meta name="description" content="ANOMIA, romanzo di Daniele Defranceschi. IORANA Edizioni. Disponibile su Amazon.">
 <meta property="og:type" content="book">
 <meta property="og:title" content="ANOMIA · Daniele Defranceschi">
-<meta property="og:description" content="Dove cercare le risposte quando la scienza smette di porsi le domande? Dal 3 dicembre 2026 su Amazon.">
+<meta property="og:description" content="Dove cercare le risposte quando la scienza smette di porsi le domande? Disponibile su Amazon.">
 <meta property="og:url" content="https://www.iorana.it/anomia/">
 <meta property="og:image" content="https://www.iorana.it/anomia/copertina.jpg">
 <link rel="icon" href="../favicon.png" type="image/png">
@@ -51,6 +49,11 @@
   }
   .domanda{font-style:italic;font-size:clamp(1.3rem,4vw,1.75rem);line-height:1.4;margin:0 auto 1.8rem;max-width:26ch}
   .uscita{color:var(--seppia);letter-spacing:.08em;font-size:1.05rem;margin:0}
+  .amazon{margin:.2rem 0 0}
+  .amazon a{display:inline-block;transition:opacity .3s ease}
+  .amazon a:hover,.amazon a:focus-visible{opacity:.8}
+  .amazon img{width:min(62vw,220px);height:auto;display:block}
+  .scheda a.link{color:var(--bronzo-chiaro);text-decoration:none;border-bottom:1px solid rgba(176,129,68,.35)}
   .pulsante{
     display:inline-block;margin-top:.4rem;padding:.7rem 1.8rem;
     color:var(--nero);background:var(--bronzo-chiaro);text-decoration:none;
@@ -105,10 +108,9 @@
     <div>
       <p class="domanda">Dove cercare le risposte quando la scienza smette di porsi le domande?</p>
 
-      <!-- AMAZON: dal 3 dicembre sostituisci la riga qui sotto con:
-      <p><a class="pulsante" href="INCOLLA-QUI-IL-LINK-AMAZON" rel="noopener">Acquista su Amazon</a></p>
-      -->
-      <p class="uscita">Dal 3 dicembre 2026 su Amazon</p>
+      <!-- AMAZON: link al libro su Amazon.it -->
+      <p class="amazon"><a href="https://www.amazon.it/dp/B0HRT1R4B6" target="_blank" rel="noopener" aria-label="ANOMIA, disponibile su Amazon">
+        <img src="disponibile_su_amazon.png" width="672" height="103" alt="Disponibile su Amazon"></a></p>
     </div>
   </section>
 
@@ -155,6 +157,7 @@
       <dt>Lingua</dt><dd>italiano</dd>
       <dt>ISBN</dt><dd>9791224352747</dd>
       <dt>Prezzo</dt><dd>16,90 €</dd>
+      <dt>Acquista</dt><dd><a class="link" href="https://www.amazon.it/dp/B0HRT1R4B6" target="_blank" rel="noopener">Amazon.it</a></dd>
     </dl>
   </section>
 
