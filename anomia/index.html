@@ -91,6 +91,11 @@
   .piede a:hover,.piede a:focus-visible{color:#f0dcb8;border-bottom-color:#f0dcb8}
   .piede p{margin:.6rem 0}
   .legale{font-size:.8rem;letter-spacing:.08em;opacity:.6}
+  .torna{position:absolute;top:1.2rem;left:16px;font-size:.95rem;letter-spacing:.12em;
+    color:var(--bronzo-chiaro);text-decoration:none;opacity:.85;transition:opacity .3s ease,color .3s ease}
+  .torna:hover,.torna:focus-visible{opacity:1;color:#f0dcb8}
+  .torna + main{margin-top:1rem}
+  @media (min-width:760px){.torna{left:2rem;top:1.6rem}.torna + main{margin-top:0}}
 
   @media (min-width:760px){
     .apertura{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;text-align:left}
@@ -100,6 +105,7 @@
 </style>
 </head>
 <body>
+<a class="torna" href="../" aria-label="Torna alla pagina principale di IORANA">← IORANA</a>
 <main>
 
   <section class="apertura">
